@@ -1,7 +1,7 @@
 Before creating the Lightline theme you need at least one color template in `estilo/themes` folder. Then proceed to add the blank template from the command line:
 
 ```sh
-npm run add-template -- addons/airline
+npm run add-template -- addons/lightline
 ```
 
 This command will create `lightline.yml` file in `estilo/addons` directory of your project. Open it, it will look like this:
