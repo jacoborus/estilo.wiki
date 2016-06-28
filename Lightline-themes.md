@@ -27,8 +27,10 @@ Then set the rest of the properties. When you are done, you can render your colo
 Open your vim config file and add the next lines:
 
 ```viml
+" enable lighline theme
 let g:PKG_NAME_lightline = 1
-colorscheme MY_COLOR_SCHEME_NAME
+" set lighline theme (in yor lightline config)
+let g:lightline = { 'colorscheme': 'MY_COLOR_SCHEME_NAME' }
 ```
 
 Replace `PKG_NAME` with the name of your package (the name from `package.json`), and `MY_COLOR_SCHEME_NAME` with the name of the colorscheme you want to activate.
