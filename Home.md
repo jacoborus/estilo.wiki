@@ -4,5 +4,5 @@
 - [Base theme]
 - [Common color palette]
 - [Extended themes]
-- [Airline theme](airline)
-- [Lightline theme](lightline)
+- [Airline theme](Airline-themes)
+- [Lightline theme](Lightline-themes)
